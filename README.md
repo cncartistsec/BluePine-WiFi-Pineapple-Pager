@@ -56,7 +56,7 @@ Nodes provide extra support data for Bluetooth scans, widen Bluetooth coverage, 
 # Author: cncartist
 # Description: Bluepine - Bluetooth Device Detection & Hunting Suite. Detection Scanner, Jammer Locator, Target Probing, Last Target and Saved Targets List Management, Save / Load Saved Target List from File, Configuration Saving, GPS, Node Support, Debugging, Privacy, Stealth, and more.  Full functionality tested on Pagers internal Bluetooth & USB CSR8510 / CSR v4.0 Bluetooth Adapter.  Without a USB CSR v4.0 Bluetooth Adapter there will be a slightly limited experience due to less signal/range, no jammer location capabilities, and inability to change the built in MAC.
 # Category: reconnaissance
-# Version: 2.0
+# Version: 2.1
 # 
 # ============================================
 # Acknowledgements: 
@@ -145,6 +145,11 @@ Nodes provide extra support data for Bluetooth scans, widen Bluetooth coverage, 
 # ============================================
 # Notes:
 # ============================================
+#  -- Bluetooth Notice (Pager Only): 
+#  -- -- -- This script was built prior to Bluetooth Recon being included on the Pager and is not built around the Pagers Recon tools.
+#  -- -- -- It will work for scanning with the Pagers Bluetooth enabled, but scans will be slower and may clash.
+#  -- -- -- For the best experience while running the suite, Bluetooth should be disabled on the Pager as the suite only accesses sytem level tools and devices and does not rely on the Pagers Recon tools.
+#  -- -- -- Bluetooth should be re-enabled on the Pager after using the suite.
 #  -- Device Hunter Scan: 
 #  -- -- -- Long Press or Tap OK on Pager to pause/stop scanning (not tested with virtual pager buttons yet)
 #  -- -- -- -- - Required when infinite scan is enabled (default)
@@ -175,6 +180,7 @@ Nodes provide extra support data for Bluetooth scans, widen Bluetooth coverage, 
 #  -- -- -- -- - AirTag: Removes ALL AirTags found with Nodes (the most common device found when scanning with Nodes)
 #  -- -- -- -- - WARNING: Filters REMOVE real devices from report/display and only applies to non-targeted scans!
 #  -- Bluetooth Device Detection: 
+#  -- -- -- Pager Only: Bluetooth must be disabled on Pager Radios or many false positives will occur.
 #  -- -- -- Please be aware of false detections!
 #  -- -- -- Bluetooth MAC's + Names are customizable with certain consumer Bluetooth Adapters.
 #  -- -- -- Flock detection is limited and best performed with BT + WiFi combined, but some battery devices and other units can broadcast BT.
@@ -270,6 +276,7 @@ Nodes provide extra support data for Bluetooth scans, widen Bluetooth coverage, 
 # ============================================
 #            Version History
 # ============================================
+# v2.1 -- GPS & RAM Optimizations, Support Native Pager GPS
 # v2.0 -- Pager FW 2.0 Compatibility & Fixes
 # v1.6 -- GPS Management, Node Support, AirTag Detection, Fixes
 # v1.5 -- Add Nest, Smart Glasses, & Tile Detection
