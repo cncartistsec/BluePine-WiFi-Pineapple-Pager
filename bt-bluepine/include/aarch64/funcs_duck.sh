@@ -1,7 +1,7 @@
 #!/bin/bash
 # Duckyscript Switch Functions for BluePine with supporting GPS Functions
 # Author: cncartist
-# Version: 2.0
+# Version: 2.1
 # 
 # check_rfkill
 # check_pygnss
